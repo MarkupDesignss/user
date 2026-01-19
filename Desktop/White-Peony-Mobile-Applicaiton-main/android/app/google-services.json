@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "906990814032",
+    "project_id": "whitepeaony-3ce43",
+    "storage_bucket": "whitepeaony-3ce43.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:906990814032:android:9a49b5eab4b23bf3e96255",
+        "android_client_info": {
+          "package_name": "com.whitepeaony"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDU_kdBaFnC-4eq3aclR4D7eXEMv7_BjUc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
